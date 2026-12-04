@@ -49,19 +49,19 @@
         "match": { "column": "label", "value": "card_1" },
         "value_column": "value",
         "label_column": "description",
-        "label": "Global biodiversity-based exports, 2024"
+        "label": "Expected increase in global trade in goods and services, 2026"
       },
       {
         "match": { "column": "label", "value": "card_2" },
         "value_column": "value",
         "label_column": "description",
-        "label": "Developing countries' share of global biodiversity-based exports, 2024"
+        "label": "Increase in global trade in AI servers, trailing four quarters"
       },
       {
         "match": { "column": "label", "value": "card_3" },
         "value_column": "value",
         "label_column": "description",
-        "label": "Top tariff faced by natural substitutes to plastics"
+        "label": "Growth in trade within East Asia, the world's fastest-growing trade region"
       }
     ]
   },
@@ -82,7 +82,7 @@
       },
       {
         "label": "Goods vs. services trade",
-        "chart_id": "AayJg"
+        "chart_id": "rhn4R"
       },
       {
         "label": "Regional trade growth",
